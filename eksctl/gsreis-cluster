@@ -6,7 +6,7 @@ metadata:
   region: us-east-2
 
 vpc:
-  id: vpc-0123456789abcdef0 # Substitua pelo ID da sua VPC
+  id: vpc-0123456789abcdef0 
   subnets:
     public:
       us-east-2a:
